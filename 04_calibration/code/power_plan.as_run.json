@@ -1,0 +1,862 @@
+{
+  "schema": "nuclear_antenna_detection_plan_v1",
+  "phase_history": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/coauthor_power_20261207/full",
+  "objective": "Estimate conditional detection sensitivity for fixed putative nuclear LHC-family transcripts; distinguish low sensitivity from supported negative results without changing the real DE analysis",
+  "decision": "Report detectable effect ranges and inconclusive candidates; do not assert identity, absence of response or validity of existing significance from power alone",
+  "Rscript": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/envs/trinity-2.15.2/bin/Rscript",
+  "R_source": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/coauthor_power_20261207/prepare/scripts/power.R",
+  "upstream_rds": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/count_vst_pca_v1_20261123/results/inclusive/DESeq2_VST_objects.rds",
+  "original_fitted_rds": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/deseq2_contrasts_v1_20261123/results/inclusive/DESeq2_fitted_model.rds",
+  "metadata": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/deseq2_contrasts_v1_20261123/inputs/sample_metadata.corrected.v1.tsv",
+  "candidate_panel": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/coauthor_power_20261207/prepare/inputs/candidate_panel.tsv",
+  "prepare_run": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/coauthor_power_20261207/prepare",
+  "pilot_run": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/coauthor_power_20261207/pilot",
+  "full_run": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/coauthor_power_20261207/full",
+  "simulation_inputs": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/coauthor_power_20261207/prepare/simulation_inputs.rds",
+  "input_refs": [
+    {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/count_vst_pca_v1_20261123/results/inclusive/DESeq2_VST_objects.rds",
+      "sha256": "9f571b784d7917732c022df3115008794739fc2e1944670ae00a81db0dfb6d84"
+    },
+    {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/deseq2_contrasts_v1_20261123/results/inclusive/DESeq2_fitted_model.rds",
+      "sha256": "f7300ac2cb365c8fefb876c32b369c17a9b098081b6c17624c13485c6bf9ccf9"
+    },
+    {
+      "path": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/deseq2_contrasts_v1_20261123/inputs/sample_metadata.corrected.v1.tsv",
+      "sha256": "73aa881be41accbebe1f7430f0fc007dfa447f44f800e5044f41b8ac7bbf42d4"
+    },
+    {
+      "path": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/coauthor_power_20261207/prepare/inputs/candidate_panel.tsv",
+      "sha256": "4988e3f9ae0b78b843ab899184592f3fd21109530d4e2334417d6ead3c4f1fdb"
+    },
+    {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/coauthor_power_20261207/prepare/completion.json",
+      "sha256": "2c83990fcddca79adb5cdb4875deb6b899bd2026f75e4b766a22e451b1819962"
+    },
+    {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/runs/coauthor_power_20261207/prepare/simulation_inputs.rds",
+      "sha256": "4b8f47b030b0b2218069f712381243d060d872526dddcbddf7dfea0297231f10"
+    }
+  ],
+  "source_refs": [
+    {
+      "path": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/coauthor_power_20261207/prepare/scripts/power.R",
+      "sha256": "0e8f13b47021d39fb4efd9523112a723465a99e5d5c8270e0c403be44c8bef6c"
+    },
+    {
+      "path": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/coauthor_power_20261207/prepare/scripts/execute.py",
+      "sha256": "70bf01e64ec5dfc868da5b8fe16fd90b9699e730ea2b527c5bb0e9da47743489"
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "null",
+      "scenario_index": 0,
+      "shift_condition": "H",
+      "fold_change": 1,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0,
+      "category": "null_calibration"
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "scenario_index": 1,
+      "shift_condition": "H",
+      "fold_change": 1.5,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "main"
+    },
+    {
+      "scenario_id": "base_H_2",
+      "scenario_index": 2,
+      "shift_condition": "H",
+      "fold_change": 2,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "main"
+    },
+    {
+      "scenario_id": "base_H_4",
+      "scenario_index": 3,
+      "shift_condition": "H",
+      "fold_change": 4,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "main"
+    },
+    {
+      "scenario_id": "half_depth_H",
+      "scenario_index": 4,
+      "shift_condition": "H",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 0.5,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "double_depth_H",
+      "scenario_index": 5,
+      "shift_condition": "H",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 2,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "half_dispersion_H",
+      "scenario_index": 6,
+      "shift_condition": "H",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 0.5,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "double_dispersion_H",
+      "scenario_index": 7,
+      "shift_condition": "H",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 2,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "zero_background_H",
+      "scenario_index": 8,
+      "shift_condition": "H",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0,
+      "category": "background_sensitivity"
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "scenario_index": 9,
+      "shift_condition": "L",
+      "fold_change": 1.5,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "main"
+    },
+    {
+      "scenario_id": "base_L_2",
+      "scenario_index": 10,
+      "shift_condition": "L",
+      "fold_change": 2,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "main"
+    },
+    {
+      "scenario_id": "base_L_4",
+      "scenario_index": 11,
+      "shift_condition": "L",
+      "fold_change": 4,
+      "replicates": 200,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "main"
+    },
+    {
+      "scenario_id": "half_depth_L",
+      "scenario_index": 12,
+      "shift_condition": "L",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 0.5,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "double_depth_L",
+      "scenario_index": 13,
+      "shift_condition": "L",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 2,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "half_dispersion_L",
+      "scenario_index": 14,
+      "shift_condition": "L",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 0.5,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "double_dispersion_L",
+      "scenario_index": 15,
+      "shift_condition": "L",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 2,
+      "background_fraction": 0.02,
+      "category": "nuisance_sensitivity"
+    },
+    {
+      "scenario_id": "zero_background_L",
+      "scenario_index": 16,
+      "shift_condition": "L",
+      "fold_change": 2,
+      "replicates": 100,
+      "depth_multiplier": 1,
+      "dispersion_multiplier": 1,
+      "background_fraction": 0,
+      "category": "background_sensitivity"
+    }
+  ],
+  "tasks": [
+    {
+      "scenario_id": "null",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "null",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "base_H_1p5",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "base_H_2",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "base_H_4",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "half_depth_H",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "half_depth_H",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "half_depth_H",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "half_depth_H",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "half_depth_H",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "double_depth_H",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "double_depth_H",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "double_depth_H",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "double_depth_H",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "double_depth_H",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "half_dispersion_H",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "half_dispersion_H",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "half_dispersion_H",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "half_dispersion_H",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "half_dispersion_H",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "double_dispersion_H",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "double_dispersion_H",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "double_dispersion_H",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "double_dispersion_H",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "double_dispersion_H",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "zero_background_H",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "zero_background_H",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "zero_background_H",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "zero_background_H",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "zero_background_H",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "base_L_1p5",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "base_L_2",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 101,
+      "last_rep": 120
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 121,
+      "last_rep": 140
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 141,
+      "last_rep": 160
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 161,
+      "last_rep": 180
+    },
+    {
+      "scenario_id": "base_L_4",
+      "first_rep": 181,
+      "last_rep": 200
+    },
+    {
+      "scenario_id": "half_depth_L",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "half_depth_L",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "half_depth_L",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "half_depth_L",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "half_depth_L",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "double_depth_L",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "double_depth_L",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "double_depth_L",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "double_depth_L",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "double_depth_L",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "half_dispersion_L",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "half_dispersion_L",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "half_dispersion_L",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "half_dispersion_L",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "half_dispersion_L",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "double_dispersion_L",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "double_dispersion_L",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "double_dispersion_L",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "double_dispersion_L",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "double_dispersion_L",
+      "first_rep": 81,
+      "last_rep": 100
+    },
+    {
+      "scenario_id": "zero_background_L",
+      "first_rep": 1,
+      "last_rep": 20
+    },
+    {
+      "scenario_id": "zero_background_L",
+      "first_rep": 21,
+      "last_rep": 40
+    },
+    {
+      "scenario_id": "zero_background_L",
+      "first_rep": 41,
+      "last_rep": 60
+    },
+    {
+      "scenario_id": "zero_background_L",
+      "first_rep": 61,
+      "last_rep": 80
+    },
+    {
+      "scenario_id": "zero_background_L",
+      "first_rep": 81,
+      "last_rep": 100
+    }
+  ],
+  "simulation_seed": 7012026,
+  "background_seed": 7122026,
+  "workers": 4,
+  "original_candidates_sha256": "1e1829dff473daab31256a5b2c6369c825a42b8efb0dc6093e6e63f04de81eb6",
+  "original_manuscript_and_results_protected": true,
+  "design": "~ condition, levels M/L/H, four independent samples each; existing labels retained",
+  "endpoint": "Correct-direction detection at native per-contrast BH<0.05, with all35681 main members and repeated native normalization/count/independent/Cook filters",
+  "generation": "Independent NB with actual full-set mean count/factor and fitted MAP dispersions; fitted trend for unfit rows; original effective lengths and offsets; no observed candidate effects used",
+  "background": "Fixed332 original-eligible noncandidate transcripts, chosen without significance/effect lookup; balanced4-fold H or L effects; zero-background sensitivity retained",
+  "direction_schedule": "Alternate each candidate direction by replicate parity;200reps give100perdirection,100give50perdirection",
+  "failure_policy": "Preserve every planned replicate; fitting failures count as nondetection in unconditional sensitivity and remain explicit; report valid-fit-only estimate separately; >5percent failed is inconclusive",
+  "limitations": [
+    "Conditional on estimated nuisance parameters and NB model",
+    "Candidate nuclear/species identity unconfirmed",
+    "No new taxonomic classification or real DE result",
+    "No between-transcript mapping/isoform covariance or quantification-bootstrap uncertainty modeled",
+    "Low-count two candidates use trend-derived dispersion and remain separately flagged",
+    "MonteCarlo95percentWilson intervals; simulation is not proof that an observed result is true"
+  ]
+}

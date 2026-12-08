@@ -1,0 +1,40 @@
+{
+  "status": "proposal_only_not_executed",
+  "objective": "Obtain a defensible uncertainty-aware assessment of differential transcript abundance and detection sensitivity without selecting methods by desired gene counts",
+  "inputs": "Existing full-assembly competitive Salmon estimates and30 saved bootstraps for all12 libraries; fixed35681 Rhodophyta-hit membership",
+  "primary_unit": "Transcript, preserving the original target universe and its origin flags",
+  "group_sensitivity": "Sum only selected hit members within29542 native Trinity groups; retain partial and conflicting-group flags; call these assembly transcript groups, not validated genes; do not add2586 outside-hit members",
+  "candidate_method": "Swish in fishpond, an inferential-replicate rank-based analysis, pending pinned-runtime readiness and full calibration checks; not yet established as a validated replacement",
+  "rationale": "Addresses quantification uncertainty while avoiding the original plug-in NB Wald approximation; aggregation alone is not a demonstrated correction",
+  "normalization": "Use the native validated length/depth scaling once on all12 selected-set libraries, before filtering. Preserve full competitive reference during quantification. Inspect scaleInfReps/import behavior and avoid double normalization.",
+  "filter": "Maintain count>=10 in>=4 of12 libraries; for group sensitivity sum unrounded estimated counts and round once, before filtering. No fold-change cutoff or outcome-based sample/feature exclusion.",
+  "comparisons": {
+    "primary": [
+      "H_vs_M",
+      "L_vs_M"
+    ],
+    "secondary": [
+      "H_vs_L"
+    ],
+    "sample_policy": "All12 original labels retained, four independent flasks per condition per corrected metadata. Pairwise tests use the corresponding4+4 libraries; bootstrap replicates never treated as biological samples."
+  },
+  "multiplicity": "Use the method native q-value procedure across each full eligible feature family; report per comparison. Do not label it BH-adjusted P or pool it with the original DESeq2 padj; do not infer a joint union FDR.",
+  "readiness": [
+    "Pinned isolated dependencies; tximport and fishpond are currently unavailable and were not installed",
+    "Counts, names, samples, effective lengths and all bootstrap sums must close exactly",
+    "Check actual4+4 permutation behavior and report unique valid label permutations; duplicated permutations are not independent evidence"
+  ],
+  "calibration_gates": [
+    "Predeclare negative and positive controls with preserved within-library inferential covariance, study sample size, feature filtering and complete normalization/testing procedure",
+    "Check count-shape realism and vary nuisance assumptions; do not rely exclusively on fixed original MAP dispersion values",
+    "Use held-out seeds/scenarios and report Monte Carlo intervals",
+    "If material error inflation persists, stop and retain exploratory claims; do not try methods or thresholds until preferred genes reappear"
+  ],
+  "nuclear_power": "Only after suitable calibration: evaluate the curated15 putative nuclear LHC transcripts/10 groups at prespecified biologically meaningful effects; distinguish estimation precision from detection power, use the full testing family, retain origin uncertainty, and report Monte Carlo intervals.",
+  "decision": "No current result adoption or manuscript change. Review this proposal with the coauthor/statistical collaborator before confirmatory reanalysis.",
+  "primary_sources": [
+    "https://bioconductor.org/packages/release/bioc/vignettes/fishpond/inst/doc/swish.html",
+    "https://bioconductor.org/packages/release/bioc/vignettes/tximport/inst/doc/tximport.html",
+    "https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Transcript-Quantification"
+  ]
+}

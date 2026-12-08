@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+03_deseq2/results/
+04_calibration/reproduced_checks*/
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+*.docx
+.env

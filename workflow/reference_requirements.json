@@ -1,0 +1,288 @@
+{
+  "scope": "Reference/software requirements present in frozen executed plans; no new reference download or search performed.",
+  "functional_plan": {
+    "local_path": "gelatinosum_automation/coauthor_review_20261207/repository_preparation/upstream_inventory/remote_plans/functional_recovery.plan.json",
+    "sha256": "69e6903e93f987548b9733a9ce6f3fa65be67f3b494c2df339629452b70dc6f3"
+  },
+  "functional_scientific_parameters": {
+    "candidate_minimum_amino_acids": 100,
+    "transdecoder_both_strands": true,
+    "genetic_code": 1,
+    "keep_all_transcripts": true,
+    "orf_retention_swissprot": "BLASTP e1e-5 max_target_seqs1, peptide evidence only",
+    "orf_retention_pfam": "Pfam38.0 hmmscan --cut_ga",
+    "interproscan_applications": [
+      "AntiFam",
+      "CDD",
+      "Coils",
+      "FunFam",
+      "Gene3D",
+      "Hamap",
+      "MobiDBLite",
+      "NCBIfam",
+      "PANTHER",
+      "Pfam",
+      "PIRSF",
+      "PIRSR",
+      "PRINTS",
+      "ProSitePatterns",
+      "ProSiteProfiles",
+      "SFLD",
+      "SMART",
+      "SUPERFAMILY"
+    ],
+    "interpro_local_precalculated_lookup_disabled": true,
+    "eggnog_mapper": "2.1.15 proteins/DIAMOND2.0.15/database5.0.2 default tax_scope automatic",
+    "rfam": "15.1 cmscan --cut_ga --rfam --nohmmonly --fmt2 --clanin --oskip",
+    "rfam_full_dataset_both_strand_megabases": 502.86314,
+    "peptide_transform": "Remove one terminal asterisk only in a derivative; preserve exact raw proteins/CDS/GFF3, never remove internal stops.",
+    "source_of_organism_identity": "Not assigned by this functional evidence pipeline"
+  },
+  "functional_reference_bindings": {
+    "pfam_hmm": {
+      "path": "/packages/apps/interproscan/5.76-107.0/data/pfam/38.0/pfam_a.hmm",
+      "identity": {
+        "inode": 9277192069,
+        "mode": 33204,
+        "size": 1927595172,
+        "mtime_ns": 1764607388246218000
+      },
+      "indexes": [
+        {
+          "path": "/packages/apps/interproscan/5.76-107.0/data/pfam/38.0/pfam_a.hmm.h3p",
+          "identity": {
+            "inode": 9274763493,
+            "mode": 33204,
+            "size": 939006916,
+            "mtime_ns": 1764608887862191000
+          }
+        },
+        {
+          "path": "/packages/apps/interproscan/5.76-107.0/data/pfam/38.0/pfam_a.hmm.h3m",
+          "identity": {
+            "inode": 9274763491,
+            "mode": 33204,
+            "size": 796850961,
+            "mtime_ns": 1764608887372965000
+          }
+        },
+        {
+          "path": "/packages/apps/interproscan/5.76-107.0/data/pfam/38.0/pfam_a.hmm.h3f",
+          "identity": {
+            "inode": 9274763492,
+            "mode": 33204,
+            "size": 453607344,
+            "mtime_ns": 1764608887642651000
+          }
+        },
+        {
+          "path": "/packages/apps/interproscan/5.76-107.0/data/pfam/38.0/pfam_a.hmm.h3i",
+          "identity": {
+            "inode": 9278733810,
+            "mode": 33204,
+            "size": 2426895,
+            "mtime_ns": 1764608887235474000
+          }
+        }
+      ]
+    },
+    "swissprot_db": {
+      "prefix": "/data/datasets/community/blast_new/swissprot",
+      "files": [
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pin",
+          "identity": {
+            "inode": 4538652712,
+            "mode": 33188,
+            "size": 3893136,
+            "mtime_ns": 1774173799000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pdb",
+          "identity": {
+            "inode": 4538652725,
+            "mode": 33188,
+            "size": 24625152,
+            "mtime_ns": 1774173802000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pog",
+          "identity": {
+            "inode": 4538652724,
+            "mode": 33188,
+            "size": 1946536,
+            "mtime_ns": 1774173799000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.ppd",
+          "identity": {
+            "inode": 4538652716,
+            "mode": 33188,
+            "size": 3893008,
+            "mtime_ns": 1774173799000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pot",
+          "identity": {
+            "inode": 4538652727,
+            "mode": 33188,
+            "size": 6190036,
+            "mtime_ns": 1774173802000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pto",
+          "identity": {
+            "inode": 4538652729,
+            "mode": 33188,
+            "size": 2356380,
+            "mtime_ns": 1774173802000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.psq",
+          "identity": {
+            "inode": 4538652714,
+            "mode": 33188,
+            "size": 186026099,
+            "mtime_ns": 1774173799000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.ppi",
+          "identity": {
+            "inode": 4538652715,
+            "mode": 33188,
+            "size": 15252,
+            "mtime_ns": 1774173799000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pjs",
+          "identity": {
+            "inode": 4538652730,
+            "mode": 33188,
+            "size": 624,
+            "mtime_ns": 1774173802000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.pos",
+          "identity": {
+            "inode": 4538652726,
+            "mode": 33188,
+            "size": 9089702,
+            "mtime_ns": 1774173800000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.ptf",
+          "identity": {
+            "inode": 4538652728,
+            "mode": 33188,
+            "size": 507904,
+            "mtime_ns": 1774173802000000000
+          }
+        },
+        {
+          "path": "/data/datasets/community/blast_new/swissprot.phr",
+          "identity": {
+            "inode": 4538652713,
+            "mode": 33188,
+            "size": 126280749,
+            "mtime_ns": 1774173799000000000
+          }
+        }
+      ],
+      "manifest": {
+        "path": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/functional_annotation_fr02_recovery_20261109/inputs/functional_annotation_existing_reference_manifest_v1_20261109.json",
+        "sha256": "ad86b807e3c0def3b3ab5b76f3a849334b7301dcb1e4aa41d58cdbc102b49b99"
+      }
+    },
+    "eggnog_data": {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/references/functional_annotation_fr02_20261109/eggnog5",
+      "artifacts": [
+        {
+          "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/references/functional_annotation_fr02_20261109/eggnog5/eggnog.db",
+          "setup_output": true
+        },
+        {
+          "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/references/functional_annotation_fr02_20261109/eggnog5/eggnog_proteins.dmnd",
+          "setup_output": true
+        },
+        {
+          "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/references/functional_annotation_fr02_20261109/eggnog5/eggnog.taxa.db",
+          "setup_output": true
+        }
+      ]
+    },
+    "rfam_cm": {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/references/functional_annotation_fr02_20261109/rfam15.1/Rfam.cm",
+      "setup_output": true
+    },
+    "rfam_clans": {
+      "path": "/scratch/stiwar30/Gelatinosum_RNASeq_fresh_20261028/references/functional_annotation_fr02_20261109/rfam15.1/Rfam.clanin",
+      "setup_output": true
+    }
+  },
+  "interproscan_runtime": {
+    "interproscan": "/packages/apps/interproscan/5.76-107.0/interproscan.sh",
+    "java_module": "jdk-12.0.2_10-gcc-12.1.0",
+    "runtime_files": [
+      {
+        "path": "/packages/apps/interproscan/5.76-107.0/interproscan.sh",
+        "sha256": "980cf53587170c0b9b78ea15a465163352dd19a3e9f5eb9796ac7a642dec9220"
+      },
+      {
+        "path": "/packages/apps/interproscan/5.76-107.0/interproscan.properties",
+        "sha256": "4872c5dfd9bd76dbf891cddf0aace8fe58a1d2321602d0f4170c1a5f819da844"
+      },
+      {
+        "path": "/packages/modulefiles/apps/interproscan/5.76-107.0.lua",
+        "sha256": "5695c69a265f56edb957b4b608330885b49fa956e3fd27163fb03ddcde99faf0"
+      }
+    ]
+  },
+  "other_required_records": [
+    {
+      "stage": "raw_QC",
+      "record": "metadata/samples_fresh.csv and metadata/staging_receipt.json",
+      "purpose": "Exact raw input identities and sample-to-mate paths"
+    },
+    {
+      "stage": "fastp",
+      "record": "metadata/trimming_plan.v1.json and runs/trimming_01/results/read_accounting.json",
+      "purpose": "Actual plan-selected front/tail settings, raw count baseline and retained mate/orphan counts"
+    },
+    {
+      "stage": "correction",
+      "record": "runs/smartclip_01/results/correction_accounting.json",
+      "sha256": "89dc7b331c756ff1a3bfdf2b3f5fe73b3ff613f4be4a57c9dd24ba15f6371463"
+    },
+    {
+      "stage": "NR_Swiss",
+      "record": "runs/annotation_evidence_fr_native_02/reference_manifest.json, preflight_complete.json and nr_dbinfo.txt",
+      "purpose": "Shared NR/Swiss-Prot database build/format identity; release/content checksums must be distinguished from inode/mtime observations"
+    },
+    {
+      "stage": "functional",
+      "record": "functional_annotation_recovery_setup_config_v1_20261109.json and reference_setup completion.json",
+      "purpose": "Frozen environment package specifications, downloaded eggNOG/Rfam URLs and full downloaded-content checksums"
+    },
+    {
+      "stage": "taxonomy",
+      "record": "red_algal_candidate_union_v2_20261123/selection_manifest.json and frozen nodes.dmp/merged.dmp source records",
+      "purpose": "Taxonomy snapshot and accepted per-source identifiers/rules"
+    },
+    {
+      "stage": "Salmon",
+      "record": "host_nextphase_preparation_v1_20261120/stages/quant_index/completion.json and v7 pilot verification",
+      "purpose": "Full-reference Salmon index identity and actual pilot admission; plan alone is not completion proof"
+    }
+  ],
+  "reproduction_boundary": "No assertion is made that all required metadata/reference content is currently in GitHub. Publication reproduction requires preserving or explicitly locating original reads, exact metadata, accepted source versions and legally distributable reference snapshots. A checksum-bound record helps audit a local run but cannot recreate an unavailable shared database."
+}

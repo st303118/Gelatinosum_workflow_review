@@ -1,0 +1,10 @@
+method	contrast	replicates	datasets_with_false_discoveries	estimated_all_null_FDR	MC95_low	MC95_high	median_false_discoveries	maximum_false_discoveries	calibration_status
+original_Wald	H_vs_M	100	100	1.0	0.9630065017930143	1	42.0	79	warning_above_nominal
+original_Wald	L_vs_M	100	100	1.0	0.9630065017930143	1	41.0	72	warning_above_nominal
+original_Wald	H_vs_L	100	100	1.0	0.9630065017930143	1	39.5	70	warning_above_nominal
+DESeq2_LRT	H_vs_M	100	79	0.79	0.7002003116591013	0.858343459380847	2.0	14	warning_above_nominal
+DESeq2_LRT	L_vs_M	100	81	0.81	0.7222115462093562	0.8748524849023126	2.0	15	warning_above_nominal
+DESeq2_LRT	H_vs_L	100	83	0.83	0.7445199523239887	0.8910643388594006	2.0	17	warning_above_nominal
+edgeR_QL	H_vs_M	100	81	0.81	0.7222115462093562	0.8748524849023126	2.0	10	warning_above_nominal
+edgeR_QL	L_vs_M	100	57	0.57	0.47215389549212317	0.6626670147588989	1.0	9	warning_above_nominal
+edgeR_QL	H_vs_L	100	59	0.59	0.4920143005341078	0.6813268697886348	1.0	10	warning_above_nominal

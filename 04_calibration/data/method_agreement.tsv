@@ -1,0 +1,4 @@
+contrast	original_significant	retained_QL	retained_LRT	retained_both_same_contrast	retained_either	retained_neither	direction_conflicts	original_calls_with_QL_direction_stable_all12	QL_retained_with_QL_direction_stable_all12	LRT_calibration	QL_calibration
+H_vs_M	161	70	82	55	97	64	0	161	70	warning_above_nominal	warning_above_nominal
+L_vs_M	37	12	13	4	21	16	0	37	12	warning_above_nominal	warning_above_nominal
+H_vs_L	144	69	60	46	83	61	0	144	69	warning_above_nominal	warning_above_nominal

@@ -1,0 +1,4 @@
+set	members	finite_ratios	median_technical_to_observed_variance	ratio_90	ratio_gt0p1_descriptive	ratio_gt0p5_descriptive	ratio_gt1_descriptive
+all_original_fitted	16636	16636	0.0252119881022062	0.0806415285960024	1210	60	11
+original_nominal_DE	283	283	0.0182454018736042	0.0757875192550074	12	1	0
+nuclear_LHC_panel	15	15	0.0241865017332742	0.0490385292999101	0	0	0

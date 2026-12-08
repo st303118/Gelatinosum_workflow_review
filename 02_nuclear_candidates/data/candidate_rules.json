@@ -1,0 +1,24 @@
+{
+  "scope": "All 700854 transcript records, independent of DE significance and condition labels. Main-set membership is used only after screening.",
+  "annotation_fields": [
+    "NR_best_title",
+    "SwissProt_best_title",
+    "orthology_preferred_names",
+    "orthology_descriptions",
+    "InterPro_accessions",
+    "Pfam_signatures"
+  ],
+  "regex": "light[- ]harvest|chlorophyll[^;\\t]{0,70}bind|fucoxanthin|\\b(?:LHC[ABCRXZQ]\\d*|LH[CR]\\d*|HLIP|Hli[ACBD]|ELIP\\d*|OHP[12]?)\\b|high[- ]light[- ]induc|early[- ]light[- ]induc|one[- ]helix|small[- ]cab|PF00504|IPR001344|RedCAP|phycobil|phycoerythrin|phycocyanin",
+  "nuclear_inference": "Conventional eukaryotic LHC-family membership supports putative nuclear encoding; plastid localization/precursor wording does not establish plastid genomic encoding. No candidate is genomically confirmed.",
+  "panels": {
+    "antenna": "LHC-family annotation/domain, excluding photosystem core and explicitly Hli/ELIP/OHP-like photoprotection annotations.",
+    "main_model_antenna": "Every Rhodophyta-hit conventional LHC candidate, including fragments/no-ORF/low-count cases; original DE count filter determines fitted status.",
+    "family_and_ORF_supported": "LHC annotation plus PF00504 or IPR001344 and a predicted ORF; supporting status is not a new taxonomic selection.",
+    "context": "Hli/ELIP/OHP-like proteins, phycobilisome/bilin annotations, photosystem core and unresolved generic chlorophyll binders retained separately."
+  },
+  "not_done": [
+    "No new sequence search, translation, topology prediction, taxonomic reassignment, expression fit or power calculation.",
+    "No nuclear identity inferred solely from a Rhodophyta hit or chloroplastic annotation.",
+    "No use of observed significance to choose the candidate panel."
+  ]
+}

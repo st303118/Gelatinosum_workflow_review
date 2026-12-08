@@ -1,0 +1,51 @@
+{
+  "normalization_alias": {
+    "executed_basename": "fr_normalization.py",
+    "local_bytes": "fr_normalization_portable_v2.py",
+    "sha256": "5ae257244b24bd2a5133fda09538f8a47f6b2899b464f527b22e9280f96b61b9",
+    "evidence": "fr_pipeline_submission.plan.portable_identity.v2.20261031.json"
+  },
+  "assembly_input_reader_alias": {
+    "executed_basename": "fr_assembly.py",
+    "local_bytes": "fr_assembly_portable_v2.py",
+    "sha256": "d3063a79b822a3f2981ae4b74fe93759a71262090549907cf7361320534f1605",
+    "evidence": "native_standard_fr_v6_20261104.py DRIVER_SHA"
+  },
+  "native_production": {
+    "source": "native_standard_fr_v6_20261104.py",
+    "job": "488491",
+    "plan": "monitoring/native_fr_02_registered_validation_v3_plan_20261104.json",
+    "readiness": "monitoring/native_fr_02_actual_readiness_restart_v6_20261104.json"
+  },
+  "functional_recovery": {
+    "source": "functional_annotation_fr02_worker_v2_recovery_20261109.py",
+    "plan_remote": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/functional_annotation_fr02_recovery_20261109/inputs/functional_annotation.plan.v1.json",
+    "plan_sha256": "69e6903e93f987548b9733a9ce6f3fa65be67f3b494c2df339629452b70dc6f3",
+    "do_not_substitute": "monitoring/functional_annotation.plan.v1.20261109.json or v2 (original failed graph)"
+  },
+  "functional_final_integration": {
+    "sequence": [
+      "rfam_schema_correction_worker_v2_20261112.py",
+      "functional_annotation_integrate_v2_rfam_schema_20261110.py",
+      "nr_recovery_v3_20261116.py"
+    ],
+    "note": "Original successful searches reused; corrected Rfam parsing and final NR adoption/integration are separate from original functional worker."
+  },
+  "nr_recovery": {
+    "plan_remote": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/nr_recovery_v3_20261116/inputs/plan.json",
+    "plan_sha256": "e525292d46cbaba8935470925359cbee6f01b19608ae61d183b0623810a5a926",
+    "source": "nr_recovery_v3_20261116.py"
+  },
+  "joint_quantification": {
+    "source": "fragment_quantification_v7_20261122.py",
+    "plan_remote": "/home/stiwar30/Gelatinosum_RNASeq_archive_20261029/history/host_quant_pilot_recovery_v7_20261122/inputs/plan.json",
+    "plan_sha256": "232929f52aa920707bbf37ef2f7708a1e7226f07d38c71edc3f9077274fe11a3",
+    "full_array": "2269785",
+    "note": "Earlier pilot versions and failed fragment exporters are history; use v7 imported adapters."
+  },
+  "red_hit_union": {
+    "source": "expand_red_candidate_union_v2_20261123.py",
+    "selection_manifest": "data_for_gelatinosum_paper/source_data/red_algal_candidate_union_v2_20261123/selection_manifest.json",
+    "reporting_plan": "monitoring/all_transcript_reporting_20261123/plan.json"
+  }
+}

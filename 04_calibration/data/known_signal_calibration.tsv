@@ -1,0 +1,7 @@
+method	contrast	known_signal_scenario	replicates	true_alternatives_full_universe	mean_false_discovery_proportion	MC95_low	MC95_high	MC_interval_method	median_discoveries	mean_false_discoveries	calibration_status	complete_null_warning_still_applies
+original_Wald	H_vs_M	base_H_2	100	181	0.5976294846342637	0.5891719708383892	0.606022510594972	Paired-dataset percentile bootstrap95% MonteCarlo interval;10000resamples	105.0	64.18	warning_mean_FDP_above_nominal	True
+edgeR_QL	H_vs_M	base_H_2	100	181	0.27329442888626665	0.26083803547679957	0.28561391463112373	Paired-dataset percentile bootstrap95% MonteCarlo interval;10000resamples	48.0	13.31	warning_mean_FDP_above_nominal	True
+original_Wald	L_vs_M	base_H_2	100	166	0.5490587915969123	0.5404765827815178	0.5576796738943242	Paired-dataset percentile bootstrap95% MonteCarlo interval;10000resamples	124.0	67.57	warning_mean_FDP_above_nominal	True
+edgeR_QL	L_vs_M	base_H_2	100	166	0.19365747597715927	0.183789920320194	0.20392723814693767	Paired-dataset percentile bootstrap95% MonteCarlo interval;10000resamples	58.0	11.47	warning_mean_FDP_above_nominal	True
+original_Wald	H_vs_L	base_H_2	100	347	0.44941402184985046	0.4431086799866158	0.45593643849107307	Paired-dataset percentile bootstrap95% MonteCarlo interval;10000resamples	184.0	84.03	warning_mean_FDP_above_nominal	True
+edgeR_QL	H_vs_L	base_H_2	100	347	0.19072690992695246	0.18244279340288233	0.19920895128361216	Paired-dataset percentile bootstrap95% MonteCarlo interval;10000resamples	111.0	21.45	warning_mean_FDP_above_nominal	True

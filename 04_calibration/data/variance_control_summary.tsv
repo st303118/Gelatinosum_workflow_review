@@ -1,0 +1,13 @@
+method	contrast	datasets	mean_false_discoveries	median_false_discoveries	datasets_with_any_false	family
+estimated_MAP	H_vs_M	10	46.3	49.0	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+estimated_MAP	L_vs_M	10	41.1	37.5	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+estimated_MAP	H_vs_L	10	43.2	41.5	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+unshrunk_gene_alpha	H_vs_M	10	179.5	185.0	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+unshrunk_gene_alpha	L_vs_M	10	177.6	177.5	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+unshrunk_gene_alpha	H_vs_L	10	178.7	179.0	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+known_alpha	H_vs_M	10	9.4	7.5	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+known_alpha	L_vs_M	10	8.4	8.0	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+known_alpha	H_vs_L	10	10.7	10.5	10	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+known_alpha_LRT	H_vs_M	10	0.2	0.0	1	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+known_alpha_LRT	L_vs_M	10	0	0.0	0	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants
+known_alpha_LRT	H_vs_L	10	0.2	0.0	2	BH across all fitted finite tests, independent filtering and Cook cutoff disabled equally in all four variants

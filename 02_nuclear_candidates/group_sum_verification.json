@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "all35681_transcripts_summed_before_filter": true,
+  "groups": 29542,
+  "values": 354504,
+  "maximum_absolute_count_difference": 1.4551915228366852e-11,
+  "group_filter_pass": 12933,
+  "count_filter": "round sum of estimated counts once;>=10 in>=4of12",
+  "independent_Python_vs_R_group_sums": true
+}

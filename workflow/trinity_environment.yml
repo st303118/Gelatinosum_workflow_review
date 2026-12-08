@@ -1,0 +1,7 @@
+name: gelatinosum-trinity-2.15.2
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - trinity=2.15.2
+  - python=3.10

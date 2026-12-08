@@ -1,0 +1,7 @@
+scenario	contrast	method	datasets	estimated_FDR	MC95_low	MC95_high	interval	datasets_with_any_false	mean_discoveries	mean_false	status
+all_null	H_vs_M	robust_voom	100	0.28	0.20139685211186212	0.3748802870992116	Wilson95% Monte Carlo	28	0.37	0.37	calibration_warning
+all_null	L_vs_M	robust_voom	100	0.12	0.06999406437019488	0.19812099426711421	Wilson95% Monte Carlo	12	0.13	0.13	calibration_warning
+all_null	H_vs_L	robust_voom	100	0.08	0.041093461484380624	0.14998107700948735	Wilson95% Monte Carlo	8	0.09	0.09	not_demonstrably_inflated_in_this_check
+known_signal	H_vs_M	robust_voom	100	0.07872939902338821	0.06785888555092966	0.08976831818593041	Percentile bootstrap95% Monte Carlo,10000 dataset resamples	82	22.32	1.83	calibration_warning
+known_signal	L_vs_M	robust_voom	100	0.04667978891613941	0.03771273487217636	0.05583198452104917	Percentile bootstrap95% Monte Carlo,10000 dataset resamples	64	26.13	1.27	not_demonstrably_inflated_in_this_check
+known_signal	H_vs_L	robust_voom	100	0.04366125377199007	0.03861941974820212	0.04884673853802368	Percentile bootstrap95% Monte Carlo,10000 dataset resamples	90	51.86	2.31	not_demonstrably_inflated_in_this_check

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "schema": "coauthor_main_DESeq2_reproduction_final_v1",
+  "executed_model_source_sha256": "24f0567b6aa50936c833136bd7c79d5ad664e6d1a4cd677cae9d0904d63a9663",
+  "actual_job": 3353964,
+  "scheduler_outcome": "Parent verified main/batch/extern COMPLETED0:0",
+  "main_reproduction": {
+    "rows_per_comparison": 35681,
+    "fitted_per_comparison": 16636,
+    "contrasts": [
+      {
+        "contrast": "H_vs_M",
+        "significant": 161,
+        "fields_checked": 19
+      },
+      {
+        "contrast": "L_vs_M",
+        "significant": 37,
+        "fields_checked": 19
+      },
+      {
+        "contrast": "H_vs_L",
+        "significant": 144,
+        "fields_checked": 19
+      }
+    ],
+    "unique_significant": 283,
+    "all_exported_numeric_fields_exactly_equal_after_file_parsing": true,
+    "maximum_absolute_difference_across_all_checked_numeric_fields": 0,
+    "NA_finite_infinity_masks_filter_convergence_and_direction_flags_match": true,
+    "input_hashes_unchanged_before_after": true
+  },
+  "runtime": "Rscript --vanilla; four R workers; OMP,OPENBLAS,MKL=1",
+  "scope": "Numerical reproduction only. Does not validate FDR calibration."
+}

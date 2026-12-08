@@ -1,0 +1,4 @@
+comparison	nominal_DE	interpretation
+H_vs_M	161	Original per-comparison BH<0.05; calibration warning applies
+L_vs_M	37	Original per-comparison BH<0.05; calibration warning applies
+H_vs_L	144	Original per-comparison BH<0.05; calibration warning applies
