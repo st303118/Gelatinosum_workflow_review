@@ -1,4 +1,4 @@
-# Batrachospermum gelatinosum: coauthor review
+# Batrachospermum gelatinosum: review
 
 Data, figures and code addressing the read-composition, model and light-harvesting questions raised during manuscript review. The manuscript and its original results have not been changed.
 
