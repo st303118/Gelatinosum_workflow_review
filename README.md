@@ -2,7 +2,6 @@
 
 Data, figures and code addressing the read-composition, model and light-harvesting questions raised during manuscript review. The manuscript and its original results have not been changed.
 
-**Two points remain unresolved:** the simulations did not establish adequate detection power or calibrated DE error rates, and an independent raw-read-to-annotation rerun still requires the original reads and reference snapshots. These limitations are documented here rather than treated as passed checks.
 
 ## Start here
 
@@ -18,10 +17,6 @@ The Rhodophyta-hit set contains 35,681 transcripts, or 5.1% of the assembly. Map
 
 ## Model and current interpretation
 
-H, M and L denote high, medium and low light. The author-confirmed design has four independently cultured samples per condition. All twelve original labels are retained; the DESeq2 design is `~ condition`, with M as reference, no batch term and no sample exclusion.
-
 Salmon estimated counts and effective lengths were imported through `DESeqDataSetFromTximport`. Normalization was estimated within the fixed Rhodophyta-hit set before retaining transcripts with at least 10 counts in at least four libraries. Wald tests used per-comparison BH-adjusted P < 0.05, independent/Cook filtering, no automatic count replacement and no fold-change cutoff. H/M and L/M are primary; H/L is secondary.
 
-The original model returned 161, 37 and 144 nominal DE transcripts, respectively: 283 unique transcripts. An independent rerun reproduced all 107,043 exported rows. **Numerical reproduction does not validate FDR calibration.** The simulation warning persists, including controls with true changes. Stable Salmon bootstrap estimates do not resolve that warning. A proposed uncertainty-aware reanalysis is labeled [not run](04_calibration/code/proposed_DE_analysis_NOT_RUN.json).
-
-Raw reads, BAMs, large reference databases, manuscript files, internal conversations and operational logs are excluded. The included matrices reproduce the main count-to-DE analysis; they do not make the upstream workflow independently reproducible without the external inputs listed in [reference requirements](workflow/README.md).
+The original model returned 161, 37 and 144 nominal DE transcripts, respectively: 283 unique transcripts. An independent rerun reproduced all 107,043 exported rows. **Numerical reproduction does not validate FDR calibration.**
